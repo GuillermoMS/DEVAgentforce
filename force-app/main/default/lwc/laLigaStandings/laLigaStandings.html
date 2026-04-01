@@ -1,0 +1,63 @@
+<template>
+    <lightning-card title="Clasificación de La Liga" icon-name="custom:custom61">
+        <div class="slds-m-around_medium">
+            <template if:true={standings}>
+                <div class="slds-scrollable_y" style="max-height: 400px;">
+                    <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered">
+                        <thead>
+                            <tr class="slds-line-height_reset">
+                                <th scope="col">
+                                    <div class="slds-truncate" title="Pos">#</div>
+                                </th>
+                                <th scope="col">
+                                    <div class="slds-truncate" title="Equipo">Equipo</div>
+                                </th>
+                                <th scope="col">
+                                    <div class="slds-truncate" title="Pts">Pts</div>
+                                </th>
+                                <th scope="col">
+                                    <div class="slds-truncate" title="PJ">PJ</div>
+                                </th>
+                                <th scope="col">
+                                    <div class="slds-truncate" title="V">V</div>
+                                </th>
+                                <th scope="col">
+                                    <div class="slds-truncate" title="E">E</div>
+                                </th>
+                                <th scope="col">
+                                    <div class="slds-truncate" title="D">D</div>
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <template for:each={standings} for:item="team">
+                                <tr class="slds-hint-parent" key={team.Id}>
+                                    <td data-label="Pos"><b>{team.Position__c}</b></td>
+                                    <td data-label="Equipo"><b>{team.Team_Name__c}</b></td>
+                                    <td data-label="Pts">
+                                        <div class="slds-truncate"><b>{team.Points__c}</b></div>
+                                    </td>
+                                    <td data-label="PJ">
+                                        <div class="slds-truncate">{team.Played_Games__c}</div>
+                                    </td>
+                                    <td data-label="V">
+                                        <div class="slds-truncate">{team.Won__c}</div>
+                                    </td>
+                                    <td data-label="E">
+                                        <div class="slds-truncate">{team.Drawn__c}</div>
+                                    </td>
+                                    <td data-label="D">
+                                        <div class="slds-truncate">{team.Lost__c}</div>
+                                    </td>
+                                </tr>
+                            </template>
+                        </tbody>
+                    </table>
+                </div>
+            </template>
+            <template if:true={error}>
+                <p class="slds-text-color_error">Error al cargar clasificación: {error}</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

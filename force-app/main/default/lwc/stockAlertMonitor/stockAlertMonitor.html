@@ -1,0 +1,23 @@
+<template>
+    <lightning-card title="Monitor de Acciones (Tiempo Real)" icon-name="custom:custom41">
+        <div class="slds-m-around_medium">
+            <p>Escuchando eventos de la bolsa. Te notificaremos si el precio de tus acciones sube o baja de los límites.
+            </p>
+
+            <template if:true={recentAlerts.length}>
+                <div class="slds-m-top_medium">
+                    <h2 class="slds-text-heading_small slds-m-bottom_small">Últimas Alertas:</h2>
+                    <ul class="slds-has-dividers_bottom-space">
+                        <template for:each={recentAlerts} for:item="alert" for:index="index">
+                            <li class="slds-item" key={alert.id}>
+                                <lightning-icon icon-name={alert.icon} size="small"
+                                    class="slds-m-right_small"></lightning-icon>
+                                <b>{alert.symbol}</b> {alert.message} a <b>${alert.price}</b>
+                            </li>
+                        </template>
+                    </ul>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>
