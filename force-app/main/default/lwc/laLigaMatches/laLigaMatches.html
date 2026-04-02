@@ -1,6 +1,12 @@
 <template>
     <lightning-card title={labels.TITLE_Partidos_La_Liga} icon-name="custom:custom53">
         <div class="slds-m-around_medium">
+            <div class="slds-m-bottom_small slds-text-align_right">
+                <lightning-button-group>
+                    <lightning-button label="Próximos Partidos" onclick={showUpcomingMatches} variant="neutral"></lightning-button>
+                    <lightning-button label="Resultados Recientes" onclick={showRecentFinishedMatches} variant="neutral"></lightning-button>
+                </lightning-button-group>
+            </div>
             <template if:true={matches}>
                 <div class="slds-scrollable_y" style="max-height: 400px;">
                     <table class="slds-table slds-table_cell-buffer slds-table_bordered">

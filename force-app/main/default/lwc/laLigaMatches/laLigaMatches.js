@@ -31,8 +31,11 @@ export default class LaLigaMatches extends LightningElement {
     @track error;
 
     @track allMatches = [];
+<<<<<<< HEAD
     @track sortDirection = 'asc';
     @track sortedBy;
+=======
+>>>>>>> feature/point5-filter-buttons
 
     @wire(getMatches)
     wiredMatches({ error, data }) {
@@ -42,6 +45,7 @@ export default class LaLigaMatches extends LightningElement {
                 isFinished: match.Status__c === 'FINISHED' || match.Status__c === 'AWARDED',
                 badgeClass: this.getBadgeClass(match.Status__c)
             }));
+<<<<<<< HEAD
             const now = Date.now();
             let mapData = [...this.allMatches];
             mapData.sort((a, b) => {
@@ -50,6 +54,9 @@ export default class LaLigaMatches extends LightningElement {
                 return diffA - diffB;
             });
             this.matches = mapData;
+=======
+            this.matches = [...this.allMatches];
+>>>>>>> feature/point5-filter-buttons
             this.error = undefined;
         } else if (error) {
             this.error = error.body ? error.body.message : error.message;
@@ -58,6 +65,7 @@ export default class LaLigaMatches extends LightningElement {
         }
     }
 
+<<<<<<< HEAD
     getBadgeClass(status) {
         let classes = 'slds-badge ';
         switch(status) {
@@ -92,6 +100,25 @@ export default class LaLigaMatches extends LightningElement {
         this.matches = data;
         this.sortDirection = this.sortDirection === 'asc' ? 'desc' : 'asc';
         this.sortedBy = field;
+=======
+    showUpcomingMatches() {
+        const now = Date.now();
+        let upcoming = this.allMatches.filter(m => !m.isFinished);
+        upcoming.sort((a, b) => {
+            const diffA = Math.abs(new Date(a.Match_Date__c).getTime() - now);
+            const diffB = Math.abs(new Date(b.Match_Date__c).getTime() - now);
+            return diffA - diffB;
+        });
+        this.matches = upcoming;
+    }
+
+    showRecentFinishedMatches() {
+        let finished = this.allMatches.filter(m => m.isFinished);
+        finished.sort((a, b) => {
+            return new Date(b.Match_Date__c).getTime() - new Date(a.Match_Date__c).getTime();
+        });
+        this.matches = finished;
+>>>>>>> feature/point5-filter-buttons
     }
 
     handleSync() {
