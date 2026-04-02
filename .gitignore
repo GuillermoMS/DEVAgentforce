@@ -46,3 +46,9 @@ $RECYCLE.BIN/
 **/__pycache__/
 **/.venv/
 **/venv/
+
+# Cursor workspace (local)
+.cursor/
+
+# Local scratch notes
+PR_POINT*.md

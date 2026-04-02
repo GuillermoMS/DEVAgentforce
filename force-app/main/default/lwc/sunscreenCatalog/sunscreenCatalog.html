@@ -1,0 +1,107 @@
+<template>
+    <lightning-card title="Sunscreen Finder" icon-name="utility:search">
+        <div class="slds-p-horizontal_medium slds-p-bottom_small">
+            <div class="filters slds-grid slds-wrap slds-gutters_small">
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4">
+                    <lightning-input
+                        type="number"
+                        label="SPF mínimo"
+                        value={minSpf}
+                        min="0"
+                        max="100"
+                        step="1"
+                        onchange={handleMinSpfChange}
+                    ></lightning-input>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4">
+                    <lightning-combobox
+                        label="Tipo de filtro"
+                        value={filterType}
+                        options={filterTypeOptions}
+                        onchange={handleFilterTypeChange}
+                    ></lightning-combobox>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4">
+                    <lightning-input
+                        type="number"
+                        label="Precio máximo"
+                        value={maxPrice}
+                        min="0"
+                        step="0.01"
+                        onchange={handleMaxPriceChange}
+                    ></lightning-input>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4">
+                    <lightning-input
+                        type="text"
+                        label="Marca"
+                        value={brand}
+                        onchange={handleBrandChange}
+                    ></lightning-input>
+                </div>
+            </div>
+        </div>
+
+        <template if:true={isLoading}>
+            <div class="slds-p-around_medium">
+                <lightning-spinner alternative-text="Cargando" size="medium"></lightning-spinner>
+            </div>
+        </template>
+
+        <template if:true={errorMessage}>
+            <div class="slds-p-around_medium slds-text-color_error">
+                {errorMessage}
+            </div>
+        </template>
+
+        <template if:true={products}>
+            <template if:true={products.length}>
+                <div class="slds-p-horizontal_medium slds-p-bottom_medium">
+                    <lightning-layout multiple-rows pull-to-boundary="small">
+                        <template for:each={products} for:item="p">
+                            <lightning-layout-item
+                                key={p.Id}
+                                size="12"
+                                small-device-size="6"
+                                medium-device-size="4"
+                                large-device-size="3"
+                                padding="around-small"
+                            >
+                                <lightning-card title={p.Name} icon-name="utility:product">
+                                    <div class="slds-p-horizontal_small slds-p-bottom_small">
+                                        <p class="line">
+                                            <span class="label">Marca</span>
+                                            <span class="value">{p.Brand__c}</span>
+                                        </p>
+                                        <p class="line">
+                                            <span class="label">SPF</span>
+                                            <span class="value">{p.SPF__c}</span>
+                                        </p>
+                                        <p class="line">
+                                            <span class="label">Filtro</span>
+                                            <span class="value">{p.Filter_Type__c}</span>
+                                        </p>
+                                        <p class="line">
+                                            <span class="label">Capacidad (ml)</span>
+                                            <span class="value">{p.Capacity_ml__c}</span>
+                                        </p>
+                                        <p class="line">
+                                            <span class="label">Precio</span>
+                                            <span class="value">{p.Price__c}</span>
+                                        </p>
+                                    </div>
+                                </lightning-card>
+                            </lightning-layout-item>
+                        </template>
+                    </lightning-layout>
+                </div>
+            </template>
+            <template if:false={products.length}>
+                <div class="slds-p-around_medium slds-text-color_weak">
+                    No hay productos que cumplan los filtros.
+                </div>
+            </template>
+        </template>
+    </lightning-card>
+</template>
+

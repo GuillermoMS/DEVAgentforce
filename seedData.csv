@@ -1,0 +1,51 @@
+Name,Family,IsActive,Brand__c,SPF__c,Capacity_ml__c,Price__c,Filter_Type__c
+ISDIN Fusion Water SPF50,Sunscreen,true,Isdin,50,50,24.95,Hybrid
+ISDIN Fotoprotector Gel Cream SPF50,Sunscreen,true,Isdin,50,250,28.90,Hybrid
+ISDIN Age Repair Fusion Water SPF50,Sunscreen,true,Isdin,50,50,29.50,Hybrid
+ISDIN Pediatrics Fusion Water SPF50,Sunscreen,true,Isdin,50,50,26.95,Hybrid
+La Roche-Posay Anthelios UVMune 400 Invisible Fluid SPF50+,Sunscreen,true,La Roche-Posay,50,50,21.90,Chemical
+La Roche-Posay Anthelios UVMune 400 Oil Control SPF50+,Sunscreen,true,La Roche-Posay,50,50,22.90,Chemical
+La Roche-Posay Anthelios Mineral One SPF50+,Sunscreen,true,La Roche-Posay,50,30,19.95,Mineral
+La Roche-Posay Anthelios Hydrating Cream SPF50,Sunscreen,true,La Roche-Posay,50,50,20.90,Chemical
+Heliocare 360 Gel Oil-Free SPF50+,Sunscreen,true,Heliocare,50,50,23.50,Chemical
+Heliocare 360 Water Gel SPF50+,Sunscreen,true,Heliocare,50,50,24.50,Chemical
+Heliocare 360 Mineral Tolerance Fluid SPF50,Sunscreen,true,Heliocare,50,50,25.90,Mineral
+Heliocare 360 Pediatrics Lotion SPF50,Sunscreen,true,Heliocare,50,200,26.90,Chemical
+Bioderma Photoderm Aquafluide SPF50+,Sunscreen,true,Bioderma,50,40,17.90,Chemical
+Bioderma Photoderm Max Spray SPF50+,Sunscreen,true,Bioderma,50,200,19.90,Chemical
+Bioderma Photoderm Mineral SPF50+,Sunscreen,true,Bioderma,50,75,18.50,Mineral
+Eucerin Oil Control Sun Gel-Cream SPF50+,Sunscreen,true,Eucerin,50,50,16.95,Chemical
+Eucerin Sensitive Protect Sun Cream SPF50+,Sunscreen,true,Eucerin,50,50,15.95,Chemical
+Avène Intense Protect SPF50+,Sunscreen,true,Avène,50,150,19.90,Chemical
+Avène Mineral Fluid SPF50+,Sunscreen,true,Avène,50,40,18.90,Mineral
+Vichy Capital Soleil UV-Age Daily SPF50+,Sunscreen,true,Vichy,50,40,22.50,Chemical
+Vichy Capital Soleil Mattifying SPF50,Sunscreen,true,Vichy,50,50,18.50,Chemical
+CeraVe AM Facial Moisturising Lotion SPF30,Sunscreen,true,CeraVe,30,52,14.90,Chemical
+CeraVe Hydrating Mineral Sunscreen SPF50,Sunscreen,true,CeraVe,50,75,15.90,Mineral
+EltaMD UV Clear Broad-Spectrum SPF46,Sunscreen,true,EltaMD,46,48,39.00,Mineral
+EltaMD UV Physical Broad-Spectrum SPF41,Sunscreen,true,EltaMD,41,85,41.00,Mineral
+Paula's Choice Resist Youth-Extending Daily Hydrating Fluid SPF50,Sunscreen,true,Paula's Choice,50,60,36.00,Chemical
+Paula's Choice Super-Light Wrinkle Defense SPF30,Sunscreen,true,Paula's Choice,30,60,36.00,Mineral
+Supergoop! Unseen Sunscreen SPF40,Sunscreen,true,Supergoop!,40,50,38.00,Chemical
+Supergoop! Mineral Matte Screen SPF40,Sunscreen,true,Supergoop!,40,45,40.00,Mineral
+Ultrasun Face SPF50+,Sunscreen,true,Ultrasun,50,50,24.00,Chemical
+Ultrasun Mineral Face SPF50,Sunscreen,true,Ultrasun,50,40,25.00,Mineral
+Neutrogena Ultra Sheer Dry-Touch SPF55,Sunscreen,true,Neutrogena,55,88,12.99,Chemical
+Neutrogena Sheer Zinc Mineral Sunscreen SPF50,Sunscreen,true,Neutrogena,50,88,14.99,Mineral
+Coppertone Sport Sunscreen Lotion SPF50,Sunscreen,true,Coppertone,50,177,9.99,Chemical
+Coppertone Pure & Simple Mineral SPF50,Sunscreen,true,Coppertone,50,177,10.99,Mineral
+Banana Boat Ultra Sport SPF50,Sunscreen,true,Banana Boat,50,177,8.99,Chemical
+Banana Boat Simply Protect Mineral SPF50,Sunscreen,true,Banana Boat,50,177,9.99,Mineral
+Garnier Ambre Solaire Super UV Fluid SPF50+,Sunscreen,true,Garnier,50,40,11.50,Chemical
+Garnier Ambre Solaire Sensitive Advanced SPF50+,Sunscreen,true,Garnier,50,200,12.50,Chemical
+Nivea Sun UV Face Shine Control SPF50,Sunscreen,true,Nivea,50,50,9.50,Chemical
+Nivea Sun Sensitive Immediate Protect SPF50+,Sunscreen,true,Nivea,50,200,10.50,Chemical
+Sun Bum Original Sunscreen Lotion SPF50,Sunscreen,true,Sun Bum,50,237,13.99,Chemical
+Sun Bum Mineral Sunscreen Lotion SPF50,Sunscreen,true,Sun Bum,50,89,14.99,Mineral
+Bondi Sands Face Lotion SPF50+,Sunscreen,true,Bondi Sands,50,75,9.99,Chemical
+Bondi Sands Mineral Face Lotion SPF50+,Sunscreen,true,Bondi Sands,50,75,12.99,Mineral
+SVR Sun Secure Fluide SPF50+,Sunscreen,true,SVR,50,50,16.90,Chemical
+SVR Sun Secure Mineral SPF50+,Sunscreen,true,SVR,50,60,17.90,Mineral
+MartiDerm The Originals Proteos Screen SPF50+,Sunscreen,true,MartiDerm,50,40,19.90,Chemical
+MartiDerm Sun Care Mineral SPF50,Sunscreen,true,MartiDerm,50,50,18.90,Mineral
+Uriage Bariésun Cream SPF50+,Sunscreen,true,Uriage,50,50,13.90,Chemical

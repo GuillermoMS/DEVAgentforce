@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>TITLE_Partidos_La_Liga</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>TITLE_Partidos_La_Liga</shortDescription>
+        <value>Partidos de La Liga</value>
+    </labels>
+    <labels>
+        <fullName>COL_Fecha</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>COL_Fecha</shortDescription>
+        <value>Fecha</value>
+    </labels>
+    <labels>
+        <fullName>COL_Local</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>COL_Local</shortDescription>
+        <value>Local</value>
+    </labels>
+    <labels>
+        <fullName>COL_Resultado</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>COL_Resultado</shortDescription>
+        <value>Resultado</value>
+    </labels>
+    <labels>
+        <fullName>COL_Visitante</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>COL_Visitante</shortDescription>
+        <value>Visitante</value>
+    </labels>
+    <labels>
+        <fullName>COL_Estado</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>COL_Estado</shortDescription>
+        <value>Estado</value>
+    </labels>
+    <labels>
+        <fullName>ERR_Cargar_Partidos</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>ERR_Cargar_Partidos</shortDescription>
+        <value>Error al cargar partidos:</value>
+    </labels>
+    <labels>
+        <fullName>BTN_Sincronizar</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>BTN_Sincronizar</shortDescription>
+        <value>Sincronizar Partidos</value>
+    </labels>
+    <labels>
+        <fullName>TOAST_Sinc_Iniciada</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>TOAST_Sinc_Iniciada</shortDescription>
+        <value>Sincronización Iniciada</value>
+    </labels>
+    <labels>
+        <fullName>TOAST_Sinc_Iniciada_Msg</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>TOAST_Sinc_Iniciada_Msg</shortDescription>
+        <value>La actualización de partidos se está ejecutando en segundo plano.</value>
+    </labels>
+    <labels>
+        <fullName>TOAST_Sinc_Error</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>TOAST_Sinc_Error</shortDescription>
+        <value>Error Sincronizando</value>
+    </labels>
+</CustomLabels>

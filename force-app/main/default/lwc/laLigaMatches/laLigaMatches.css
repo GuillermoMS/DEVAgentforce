@@ -1,0 +1,24 @@
+.badge-finished {
+    background-color: black;
+    color: white;
+}
+
+.badge-scheduled {
+    background-color: #e0f2fe;
+    color: #0284c7;
+}
+
+.badge-inplay {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.badge-postponed {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.badge-default {
+    background-color: #f3f4f6;
+    color: #374151;
+}
