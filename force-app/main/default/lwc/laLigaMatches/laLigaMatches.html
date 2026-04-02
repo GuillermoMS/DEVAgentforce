@@ -1,39 +1,39 @@
 <template>
-    <lightning-card title="Partidos de La Liga" icon-name="custom:custom53">
+    <lightning-card title={labels.TITLE_Partidos_La_Liga} icon-name="custom:custom53">
         <div class="slds-m-around_medium">
             <template if:true={matches}>
                 <div class="slds-scrollable_y" style="max-height: 400px;">
                     <table class="slds-table slds-table_cell-buffer slds-table_bordered">
                         <thead>
                             <tr class="slds-line-height_reset">
-                                <th scope="col"><div class="slds-truncate" title="Fecha">Fecha</div></th>
-                                <th scope="col"><div class="slds-truncate" title="Local">Local</div></th>
-                                <th scope="col"><div class="slds-truncate" title="Resultado">Resultado</div></th>
-                                <th scope="col"><div class="slds-truncate" title="Visitante">Visitante</div></th>
-                                <th scope="col"><div class="slds-truncate" title="Estado">Estado</div></th>
+                                <th scope="col"><div class="slds-truncate" title={labels.COL_Fecha}>{labels.COL_Fecha}</div></th>
+                                <th scope="col"><div class="slds-truncate" title={labels.COL_Local}>{labels.COL_Local}</div></th>
+                                <th scope="col"><div class="slds-truncate" title={labels.COL_Resultado}>{labels.COL_Resultado}</div></th>
+                                <th scope="col"><div class="slds-truncate" title={labels.COL_Visitante}>{labels.COL_Visitante}</div></th>
+                                <th scope="col"><div class="slds-truncate" title={labels.COL_Estado}>{labels.COL_Estado}</div></th>
                             </tr>
                         </thead>
                         <tbody>
                             <template for:each={matches} for:item="match">
                                 <tr class="slds-hint-parent" key={match.Id}>
-                                    <td data-label="Fecha">
+                                    <td data-label={labels.COL_Fecha}>
                                         <div class="slds-truncate">
                                             <lightning-formatted-date-time value={match.Match_Date__c} year="numeric" month="short" day="2-digit" hour="2-digit" minute="2-digit"></lightning-formatted-date-time>
                                         </div>
                                     </td>
-                                    <td data-label="Local">
+                                    <td data-label={labels.COL_Local}>
                                         <div class="slds-truncate"><b>{match.Home_Team__c}</b></div>
                                     </td>
-                                    <td data-label="Resultado">
+                                    <td data-label={labels.COL_Resultado}>
                                         <div class="slds-truncate slds-text-align_center">
                                             <span if:true={match.isFinished}>{match.Home_Score__c} - {match.Away_Score__c}</span>
                                             <span if:false={match.isFinished}>vs</span>
                                         </div>
                                     </td>
-                                    <td data-label="Visitante">
+                                    <td data-label={labels.COL_Visitante}>
                                         <div class="slds-truncate"><b>{match.Away_Team__c}</b></div>
                                     </td>
-                                    <td data-label="Estado">
+                                    <td data-label={labels.COL_Estado}>
                                         <div class="slds-truncate">
                                             <lightning-badge label={match.Status__c}></lightning-badge>
                                         </div>
@@ -45,10 +45,10 @@
                 </div>
             </template>
             <template if:true={error}>
-                <p class="slds-text-color_error">Error al cargar partidos: {error}</p>
+                <p class="slds-text-color_error">{labels.ERR_Cargar_Partidos} {error}</p>
             </template>
             <div class="slds-m-top_medium slds-text-align_center">
-                <lightning-button label="Sincronizar Partidos" onclick={handleSync} variant="brand"></lightning-button>
+                <lightning-button label={labels.BTN_Sincronizar} onclick={handleSync} variant="brand"></lightning-button>
             </div>
         </div>
     </lightning-card>
