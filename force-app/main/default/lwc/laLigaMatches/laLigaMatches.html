@@ -6,11 +6,11 @@
                     <table class="slds-table slds-table_cell-buffer slds-table_bordered">
                         <thead>
                             <tr class="slds-line-height_reset">
-                                <th scope="col"><div class="slds-truncate" title={labels.COL_Fecha}>{labels.COL_Fecha}</div></th>
-                                <th scope="col"><div class="slds-truncate" title={labels.COL_Local}>{labels.COL_Local}</div></th>
-                                <th scope="col"><div class="slds-truncate" title={labels.COL_Resultado}>{labels.COL_Resultado}</div></th>
-                                <th scope="col"><div class="slds-truncate" title={labels.COL_Visitante}>{labels.COL_Visitante}</div></th>
-                                <th scope="col"><div class="slds-truncate" title={labels.COL_Estado}>{labels.COL_Estado}</div></th>
+                                <th class="slds-is-sortable" scope="col" data-field="Match_Date__c" onclick={handleSort} style="cursor: pointer;"><div class="slds-truncate" title={labels.COL_Fecha}>{labels.COL_Fecha} ↕</div></th>
+                                <th class="slds-is-sortable" scope="col" data-field="Home_Team__c" onclick={handleSort} style="cursor: pointer;"><div class="slds-truncate" title={labels.COL_Local}>{labels.COL_Local} ↕</div></th>
+                                <th class="slds-is-sortable" scope="col" data-field="Home_Score__c" onclick={handleSort} style="cursor: pointer;"><div class="slds-truncate" title={labels.COL_Resultado}>{labels.COL_Resultado} ↕</div></th>
+                                <th class="slds-is-sortable" scope="col" data-field="Away_Team__c" onclick={handleSort} style="cursor: pointer;"><div class="slds-truncate" title={labels.COL_Visitante}>{labels.COL_Visitante} ↕</div></th>
+                                <th class="slds-is-sortable" scope="col" data-field="Status__c" onclick={handleSort} style="cursor: pointer;"><div class="slds-truncate" title={labels.COL_Estado}>{labels.COL_Estado} ↕</div></th>
                             </tr>
                         </thead>
                         <tbody>

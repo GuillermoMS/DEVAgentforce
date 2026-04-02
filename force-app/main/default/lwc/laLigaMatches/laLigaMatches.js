@@ -30,15 +30,20 @@ export default class LaLigaMatches extends LightningElement {
     @track matches;
     @track error;
 
+    @track allMatches = [];
+    @track sortDirection = 'asc';
+    @track sortedBy;
+
     @wire(getMatches)
     wiredMatches({ error, data }) {
         if (data) {
-            let mapData = data.map(match => ({
+            this.allMatches = data.map(match => ({
                 ...match,
                 isFinished: match.Status__c === 'FINISHED' || match.Status__c === 'AWARDED',
                 badgeClass: this.getBadgeClass(match.Status__c)
             }));
             const now = Date.now();
+            let mapData = [...this.allMatches];
             mapData.sort((a, b) => {
                 const diffA = Math.abs(new Date(a.Match_Date__c).getTime() - now);
                 const diffB = Math.abs(new Date(b.Match_Date__c).getTime() - now);
@@ -49,6 +54,7 @@ export default class LaLigaMatches extends LightningElement {
         } else if (error) {
             this.error = error.body ? error.body.message : error.message;
             this.matches = undefined;
+            this.allMatches = [];
         }
     }
 
@@ -70,6 +76,22 @@ export default class LaLigaMatches extends LightningElement {
             default:
                 return classes + 'badge-default';
         }
+    }
+
+    handleSort(event) {
+        let field = event.currentTarget.dataset.field;
+        let reverse = this.sortDirection === 'asc' ? 1 : -1;
+        
+        let data = [...this.matches];
+        data.sort((a, b) => {
+            let valA = a[field] ? a[field] : '';
+            let valB = b[field] ? b[field] : '';
+            return valA > valB ? 1 * reverse : -1 * reverse;
+        });
+        
+        this.matches = data;
+        this.sortDirection = this.sortDirection === 'asc' ? 'desc' : 'asc';
+        this.sortedBy = field;
     }
 
     handleSync() {
