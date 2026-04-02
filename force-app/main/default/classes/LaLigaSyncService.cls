@@ -1,8 +1,16 @@
 public with sharing class LaLigaSyncService {
-    // API Key configurada desde football-data.org (gratuita para la liga principal BBVA/Liga Santander)
-    // Se recomienda usar Custom Metadata Types o Named Credentials en lugar de hardcodear variables
-    private static final String API_KEY = '46e3f4f92b134515a1be70b784d36641';
-    private static final String BASE_URL = 'https://api.football-data.org/v4/competitions/PD/';
+    // Configuración obtenida desde Custom Metadata Type (API_Config__mdt)
+    private static final String CONFIG_DEVELOPER_NAME = 'LaLiga_Football_Data';
+    private static final String API_KEY;
+    private static final String BASE_URL;
+
+    // Bloque estático para inicializar las variables desde Custom Metadata
+    static {
+        API_Config__mdt config = API_Config__mdt.getInstance(CONFIG_DEVELOPER_NAME);
+        API_KEY = config.API_Key__c;
+        BASE_URL = config.Base_URL__c;
+    }
+
 
     @future(callout=true)
     public static void syncMatches() {
