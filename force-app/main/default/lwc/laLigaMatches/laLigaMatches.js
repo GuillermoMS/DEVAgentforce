@@ -12,12 +12,33 @@ export default class LaLigaMatches extends LightningElement {
         if (data) {
             this.matches = data.map(match => ({
                 ...match,
-                isFinished: match.Status__c === 'FINISHED' || match.Status__c === 'AWARDED'
+                isFinished: match.Status__c === 'FINISHED' || match.Status__c === 'AWARDED',
+                badgeClass: this.getBadgeClass(match.Status__c)
             }));
             this.error = undefined;
         } else if (error) {
             this.error = error.body ? error.body.message : error.message;
             this.matches = undefined;
+        }
+    }
+
+    getBadgeClass(status) {
+        let classes = 'slds-badge ';
+        switch(status) {
+            case 'FINISHED':
+            case 'AWARDED':
+                return classes + 'badge-finished';
+            case 'SCHEDULED':
+            case 'TIMED':
+                return classes + 'badge-scheduled';
+            case 'IN_PLAY':
+            case 'PAUSED':
+                return classes + 'badge-inplay';
+            case 'POSTPONED':
+            case 'CANCELLED':
+                return classes + 'badge-postponed';
+            default:
+                return classes + 'badge-default';
         }
     }
 
