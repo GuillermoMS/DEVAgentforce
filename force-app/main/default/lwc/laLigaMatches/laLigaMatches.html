@@ -6,11 +6,11 @@
                     <table class="slds-table slds-table_cell-buffer slds-table_bordered">
                         <thead>
                             <tr class="slds-line-height_reset">
-                                <th scope="col"><div class="slds-truncate" title="Fecha">Fecha</div></th>
-                                <th scope="col"><div class="slds-truncate" title="Local">Local</div></th>
-                                <th scope="col"><div class="slds-truncate" title="Resultado">Resultado</div></th>
-                                <th scope="col"><div class="slds-truncate" title="Visitante">Visitante</div></th>
-                                <th scope="col"><div class="slds-truncate" title="Estado">Estado</div></th>
+                                <th class="slds-is-sortable" scope="col" data-field="Match_Date__c" onclick={handleSort} style="cursor: pointer;"><div class="slds-truncate" title="Fecha">Fecha ↕</div></th>
+                                <th class="slds-is-sortable" scope="col" data-field="Home_Team__c" onclick={handleSort} style="cursor: pointer;"><div class="slds-truncate" title="Local">Local ↕</div></th>
+                                <th class="slds-is-sortable" scope="col" data-field="Home_Score__c" onclick={handleSort} style="cursor: pointer;"><div class="slds-truncate" title="Resultado">Resultado ↕</div></th>
+                                <th class="slds-is-sortable" scope="col" data-field="Away_Team__c" onclick={handleSort} style="cursor: pointer;"><div class="slds-truncate" title="Visitante">Visitante ↕</div></th>
+                                <th class="slds-is-sortable" scope="col" data-field="Status__c" onclick={handleSort} style="cursor: pointer;"><div class="slds-truncate" title="Estado">Estado ↕</div></th>
                             </tr>
                         </thead>
                         <tbody>
